@@ -5,4 +5,9 @@
   <Folder Name="/Task1/">
     <Project Path="Tyuiu.RozumVA.Sprint0.Task1.V0/Tyuiu.RozumVA.Sprint0.Task1.V0.csproj" />
   </Folder>
+  <Folder Name="/Task2/">
+    <Project Path="Tyuiu.RozumVA.Sprint0.Task2.V0.Lib/Tyuiu.RozumVA.Sprint0.Task2.V0.Lib.csproj" />
+    <Project Path="Tyuiu.RozumVA.Sprint0.Task2.V0.Test/Tyuiu.RozumVA.Sprint0.Task2.V0.Test.csproj" />
+    <Project Path="Tyuiu.RozumVA.Sprint0.Task2.V0/Tyuiu.RozumVA.Sprint0.Task2.V0.csproj" />
+  </Folder>
 </Solution>
